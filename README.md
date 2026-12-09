@@ -235,12 +235,12 @@ Conversational AI assistant built for healthcare queries — combining retrieval
 
 | Project | Status | Last Push |
 |---------|--------|-----------|
-| Readmission Prevention Signal Agent | 🟢 Active | 2026-12-07 |
-| SDOH Extractor | 🟢 Active | 2026-12-07 |
-| LinkedIn Outreach Agent | 🟢 Active | 2026-12-03 |
-| Substack Content Agent | 🟡 In Progress | 2026-06-13 |
+| Readmission Prevention Signal Agent | 🟢 Active | 2026-12-09 |
+| SDOH Extractor | 🟢 Active | 2026-12-09 |
+| Substack Content Agent | 🟡 Stale | 2026-06-13 |
+| LinkedIn Outreach Agent | 🟡 In Progress | 2026-12-09 |
 
-> 🤖 *Auto-updated daily by Git-Pulse agent · Last sync: 2026-12-07 09:00 PT*
+> 🤖 *Auto-updated daily by Git-Pulse agent · Last sync: 2026-12-09 09:00 PT*
 <!-- GIT-PULSE:END -->
 
 
